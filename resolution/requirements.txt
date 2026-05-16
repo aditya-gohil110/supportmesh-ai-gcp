@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+google-genai
+google-cloud-aiplatform
+google-cloud-firestore
+python-dotenv

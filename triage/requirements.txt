@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+google-genai
+google-cloud-aiplatform
+google-cloud-pubsub
+google-cloud-firestore
+python-dotenv
+azure-confidentialledger
+azure-identity
